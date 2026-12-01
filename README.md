@@ -26,6 +26,3 @@ Signed APK: [`app/release/ICT602CS251-5B-HISYAMROSLI-VoltWise.apk`](app/release/
 
 
 
-Open the project in Android Studio (Java, minSdk 26, targetSdk 37). The calculator unit tests run with `./gradlew testDebugUnitTest`.
-
-© 2026 Hisyam Rosli
